@@ -1,0 +1,6 @@
+# 工具临时目录 / 系统垃圾
+.tmp-tool-results/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
